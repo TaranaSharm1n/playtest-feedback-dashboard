@@ -24,10 +24,10 @@ The application will allow a user to:
   
 ## First development Milestone
 
-A user can create a game project by entering its name, description and optional genre. The project is saved in a database, eappers on the project page, and remains available after the browser is refreshed. 
+A user can create a game project by entering its name, description and optional genre. The project is saved in a database, appears on the project page, and remains available after the browser is refreshed. 
 
 
-##Not included in the first MVP
+## Not included in the first MVP
 
 - Multiple team members editing the same project
 - Team invitations, roles, or permissions
