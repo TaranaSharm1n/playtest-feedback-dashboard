@@ -1,0 +1,21 @@
+# Environment variables and private configuration
+.env
+.env.*
+!.env.example
+
+# JavaScript dependencies and build output
+node_modules/
+dist/
+
+# Python virtual environment and cache files
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Editor-specific files
+.vscode/
+
+# Windows and macOS system files
+Thumbs.db
+.DS_Store
